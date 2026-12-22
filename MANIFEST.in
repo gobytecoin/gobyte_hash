@@ -1,1 +1,4 @@
-include neoscrypt.h
+include gobyte.h
+include sha3/neoscrypt.h
+include test.py
+include LICENSE
